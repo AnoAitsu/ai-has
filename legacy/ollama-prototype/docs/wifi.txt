@@ -1,0 +1,4 @@
+WiFi Troubleshooting
+If you cannot connect to wifi, turn wifi off and on, forget the network and reconnect, then restart your device.
+
+If other devices connect fine, restart your laptop. If nobody can connect, it may be a network outage, so report it to IT.

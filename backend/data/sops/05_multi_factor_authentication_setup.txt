@@ -1,0 +1,16 @@
+Title: Multi-Factor Authentication Setup
+Category: Access
+
+Multi-factor authentication (MFA) is required for all company accounts. You need an authenticator app on your phone.
+
+Enroll a new device:
+1. Install the company-approved authenticator app from your phone's app store.
+2. On a computer, open the security settings page of your account and choose "Add sign-in method".
+3. Select "Authenticator app" and scan the QR code with the app.
+4. Enter the 6-digit code shown in the app to confirm.
+
+Change to a new phone:
+1. Keep your old phone until the new one is working, if possible.
+2. Add the new phone using the steps above, then remove the old device from the security settings page.
+
+If you lost your old phone and cannot sign in, create a support ticket. The service desk must verify your identity before resetting MFA.

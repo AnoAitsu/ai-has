@@ -1,0 +1,13 @@
+Title: VPN Client Installation
+Category: VPN
+
+Use this procedure to install the company VPN client on a company laptop for the first time.
+
+1. Open Software Center on your laptop and search for "Company VPN Client".
+2. Click Install and wait until the status shows Installed. Do not restart during installation.
+3. Open the VPN client from the Start menu.
+4. Enter the VPN address shown on the IT service portal under "Remote Access".
+5. Sign in with your company username and password, then approve the multi-factor authentication prompt.
+6. Confirm the client shows Connected.
+
+If "Company VPN Client" is not listed in Software Center, submit a Software Access Request. For personal devices, VPN installation is not supported; contact the service desk.

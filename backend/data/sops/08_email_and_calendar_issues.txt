@@ -1,0 +1,16 @@
+Title: Email and Calendar Issues
+Category: Software
+
+Use this procedure for email or calendar problems.
+
+Email or calendar not syncing:
+1. Check your internet connection.
+2. Close and reopen the email application.
+3. On a phone, remove the work account and add it again.
+4. Wait 10 minutes for sync to catch up.
+
+Mailbox full: delete large attachments and empty the Deleted Items and Archive folders. Mailbox size is limited, and you cannot send mail when it is full.
+
+Sign-in errors: confirm your password is current and that your account is not locked. If you changed your password recently, update it in every email app on every device.
+
+Missing meetings: check that the correct calendar is selected and that filters are off. If the problem continues, create a support ticket with a screenshot of the error.

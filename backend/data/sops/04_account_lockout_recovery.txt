@@ -1,0 +1,13 @@
+Title: Account Lockout Recovery
+Category: Access
+
+Your account is locked automatically after 5 failed sign-in attempts. This protects your account from guessing attacks.
+
+Waiting period: the account unlocks by itself after 30 minutes. Do not keep trying to sign in during this time, because each failed attempt can restart the wait.
+
+If you cannot wait:
+1. Use the self-service password portal to reset your password. A successful reset also unlocks the account.
+2. If you cannot reset it yourself, submit an unlock request through a support ticket. State your company email and the device you were using.
+3. The service desk will verify your identity before unlocking the account.
+
+Common causes: an old saved password on your phone or laptop, or a recent password change. Update the saved password on all devices after you change it.

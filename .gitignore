@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual envs
+venv/
+.venv/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases & data
+data/aihas.db*
+data/chroma/
+backend/data/aihas.db*
+backend/data/chroma/
+*.db
+*.db-shm
+*.db-wal
+backend/Ai-HAS-main/
+
+# Environment
+.env
+backend/.env
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/

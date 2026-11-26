@@ -1,0 +1,16 @@
+Title: Software Installation Request
+Category: Software
+
+Use this procedure to install software on your company laptop.
+
+Approved software: programs on the approved software list can be installed by you through Software Center.
+1. Open Software Center from the Start menu.
+2. Search for the program and click Install.
+3. Wait for the status to show Installed.
+
+Software not on the list: you cannot install it yourself.
+1. Open the IT service portal and choose "Request software installation".
+2. Give the software name, version, and the business reason.
+3. IT reviews the request for security and licensing, usually within 3 business days.
+
+Do not download installers from the internet. Unapproved software may be removed from your device.

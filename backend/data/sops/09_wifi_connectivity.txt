@@ -1,0 +1,17 @@
+Title: Wi-Fi Connectivity
+Category: Network
+
+Use this procedure to connect to the company Wi-Fi network or to fix a failed connection.
+
+Connect for the first time:
+1. Open the Wi-Fi list on your laptop and select the company network.
+2. Sign in with your company username and password.
+3. Accept the certificate prompt if you are asked.
+
+Connection fails or is slow:
+1. Turn Wi-Fi off and on again.
+2. Choose "Forget" for the company network, then reconnect and sign in again.
+3. Move closer to an access point and check that other devices connect.
+4. Restart your laptop.
+
+Guest Wi-Fi is for visitors only; company devices must use the company network. If the problem affects many people in one area, report it to the service desk through a support ticket with your location.

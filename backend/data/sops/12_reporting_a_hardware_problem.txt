@@ -1,0 +1,17 @@
+Title: Reporting a Hardware Problem
+Category: Hardware
+
+Use this procedure when your laptop, monitor, keyboard, mouse, or another device is broken or not working properly.
+
+Collect this information first:
+1. The asset tag, which is the sticker on the device, and the device model.
+2. What is wrong, when it started, and what you were doing.
+3. Any error message, and a photo of the problem if possible.
+4. Your location and a way to reach you.
+
+Log a ticket:
+1. Tell the assistant you want to report a hardware problem, or open the IT service portal.
+2. Give the information above.
+3. Choose a priority: high if you cannot work at all, medium if you can work with difficulty, low if it is a minor issue.
+
+You receive a ticket number. IT may ask you to bring the device in or may send a replacement. Do not open or repair the device yourself.

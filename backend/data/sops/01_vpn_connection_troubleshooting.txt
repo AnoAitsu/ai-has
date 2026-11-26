@@ -1,0 +1,13 @@
+Title: VPN Connection Troubleshooting
+Category: VPN
+
+Use this procedure when the company VPN client will not connect or keeps disconnecting.
+
+1. Check your internet connection by opening any public website. If it fails, fix your home or office network first.
+2. Fully quit the VPN client and start it again.
+3. Re-enter your username and password. If you changed your password recently, sign out of the VPN client and sign in again with the new one.
+4. Make sure your device date and time are set to update automatically. A wrong clock causes sign-in failures.
+5. Turn off any other VPN or proxy software, then try again.
+6. Restart your computer and reconnect.
+
+When to escalate: if the VPN still fails after these steps, or you see an error about a certificate or "access denied", create a support ticket. Include the exact error message and the time it happened.

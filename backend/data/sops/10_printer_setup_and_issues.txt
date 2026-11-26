@@ -1,0 +1,14 @@
+Title: Printer Setup and Issues
+Category: Hardware
+
+Add a printer:
+1. Open Settings, then Printers and scanners, then Add a printer.
+2. Choose the printer by the name on its label, usually your floor and a number.
+3. Wait for the driver to install, then print a test page.
+
+Stuck print queue:
+1. Open the printer queue and cancel all pending jobs.
+2. Turn the printer off, wait 30 seconds, and turn it on.
+3. Restart the print spooler by restarting your computer, then print again.
+
+Common errors: "Printer offline" usually means a network problem; check that you are on the company network. "Paper jam" or "toner low" must be handled at the printer; follow the on-screen guide or contact the facilities team. If the printer stays offline for everyone, create a support ticket.

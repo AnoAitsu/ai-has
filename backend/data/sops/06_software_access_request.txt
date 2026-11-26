@@ -1,0 +1,12 @@
+Title: Software Access Request
+Category: Software
+
+Use this procedure to get access or a license for software you do not have yet, such as Adobe, design tools, or project tools.
+
+1. Open the IT service portal and choose "Request software access".
+2. Select the software from the catalog. If it is not listed, choose "Other" and name it.
+3. Write a short business reason for why you need it.
+4. Submit the form. Your manager receives an approval request.
+5. After your manager approves, IT assigns the license.
+
+Expected time: about 2 business days after manager approval. You receive an email when access is ready. Sign out and sign in again if the software does not show your license.

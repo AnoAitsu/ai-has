@@ -1,0 +1,29 @@
+services:
+  backend:
+    build: ./backend
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+    env_file: ./backend/.env
+    environment:
+      DATABASE_PATH: /app/data/aihas.db
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/data
+      - chroma_data:/app/data/chroma   # Chroma persistence: delete this volume when re-embedding
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    command: streamlit run frontend/app.py --server.port 8501 --server.address 0.0.0.0
+    env_file: ./backend/.env
+    environment:
+      BACKEND_URL: http://backend:8000
+      USE_MOCK: "false"
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
+
+volumes:
+  chroma_data:

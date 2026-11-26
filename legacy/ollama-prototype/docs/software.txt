@@ -1,0 +1,4 @@
+Software Access Requests
+Standard software (Office, Slack, Zoom) is available to all employees through the Company Portal.
+
+Special software (Adobe, IDEs, database tools) requires manager approval. Create a ticket with the software name and manager name.

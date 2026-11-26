@@ -1,0 +1,16 @@
+Title: Shared Drive Access
+Category: Access
+
+Use this procedure to get access to a team shared drive and to open it on your computer.
+
+Request access:
+1. Open the IT service portal and choose "Request shared drive access".
+2. Enter the drive or folder name and your business reason.
+3. The drive owner or your manager must approve the request. Access is usually granted within 1 business day after approval.
+
+Map the drive:
+1. Open File Explorer and choose "Map network drive".
+2. Pick a drive letter and enter the path given by the drive owner.
+3. Tick "Reconnect at sign-in" and finish.
+
+Access denied: confirm your access was approved, then restart your computer. If you work remotely, connect to the VPN first, because shared drives open only on the company network or VPN.
